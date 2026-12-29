@@ -5,20 +5,20 @@
 class Devtui < Formula
   desc ""
   homepage "https://devtui.com"
-  version "0.36.0"
+  version "0.37.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/skatkov/devtui/releases/download/v0.36.0/devtui_Darwin_x86_64.tar.gz"
-      sha256 "dcc18ce85671a740943281d4fdedb01bb141b90b149051491aafc100c731dacd"
+      url "https://github.com/skatkov/devtui/releases/download/v0.37.0/devtui_Darwin_x86_64.tar.gz"
+      sha256 "5e98648df96f5ab4bed0b34dadf4572d9b91df05d0ed497ed1c16768142b5760"
 
       define_method(:install) do
         bin.install "devtui"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/skatkov/devtui/releases/download/v0.36.0/devtui_Darwin_arm64.tar.gz"
-      sha256 "abd4c5a0dad0c0c8cd4fa51bab2e13e20ea3b4bdd4ab28776eb787bb18a24284"
+      url "https://github.com/skatkov/devtui/releases/download/v0.37.0/devtui_Darwin_arm64.tar.gz"
+      sha256 "ddb7fc176cb7e98a244821a652e06c11ce56b230a08f727696409d4e96114195"
 
       define_method(:install) do
         bin.install "devtui"
@@ -28,15 +28,15 @@ class Devtui < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skatkov/devtui/releases/download/v0.36.0/devtui_Linux_x86_64.tar.gz"
-      sha256 "032430c743e0829d8a6537e59eee1ea8ff145b3a5cafb310d3b2a918d01d3e46"
+      url "https://github.com/skatkov/devtui/releases/download/v0.37.0/devtui_Linux_x86_64.tar.gz"
+      sha256 "72de286819fcfcd472d74f11e1350d5feca3365939ad599df1d1d16b3449c630"
       define_method(:install) do
         bin.install "devtui"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skatkov/devtui/releases/download/v0.36.0/devtui_Linux_arm64.tar.gz"
-      sha256 "634041fc8f0ed21d4741bbecc082e855049483ce4999429d351f8b64d7cbefb0"
+      url "https://github.com/skatkov/devtui/releases/download/v0.37.0/devtui_Linux_arm64.tar.gz"
+      sha256 "cdbb73530eb27af43121b8ad0c1cae3fb36a1f9ccdc09ddf930d721ae1613087"
       define_method(:install) do
         bin.install "devtui"
       end
@@ -44,7 +44,7 @@ class Devtui < Formula
   end
 
   def caveats
-    <<~EOS
+    <<~'EOS'
       Linux user need to install additional dependencies.
       • Wayland: brew install wl-clipboard • X11: brew install xclip (or xsel)
       To check your session type: echo $XDG_SESSION_TYPE
