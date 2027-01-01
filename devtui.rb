@@ -5,20 +5,20 @@
 class Devtui < Formula
   desc ""
   homepage "https://devtui.com"
-  version "0.37.0"
+  version "0.38.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/skatkov/devtui/releases/download/v0.37.0/devtui_Darwin_x86_64.tar.gz"
-      sha256 "5e98648df96f5ab4bed0b34dadf4572d9b91df05d0ed497ed1c16768142b5760"
+      url "https://github.com/skatkov/devtui/releases/download/v0.38.0/devtui_Darwin_x86_64.tar.gz"
+      sha256 "0f9c1ff531993d5e16df8bed85d1992e336cc5785cfe03a47496ccd84d0a1ef0"
 
       define_method(:install) do
         bin.install "devtui"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/skatkov/devtui/releases/download/v0.37.0/devtui_Darwin_arm64.tar.gz"
-      sha256 "ddb7fc176cb7e98a244821a652e06c11ce56b230a08f727696409d4e96114195"
+      url "https://github.com/skatkov/devtui/releases/download/v0.38.0/devtui_Darwin_arm64.tar.gz"
+      sha256 "a0e271c2754fbb7e28c0dfac542d986b6adb72ca21b00e8761e30d6b09a2c55c"
 
       define_method(:install) do
         bin.install "devtui"
@@ -28,15 +28,15 @@ class Devtui < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skatkov/devtui/releases/download/v0.37.0/devtui_Linux_x86_64.tar.gz"
-      sha256 "72de286819fcfcd472d74f11e1350d5feca3365939ad599df1d1d16b3449c630"
+      url "https://github.com/skatkov/devtui/releases/download/v0.38.0/devtui_Linux_x86_64.tar.gz"
+      sha256 "5b9b5f75c4ad87ca8df690d48419ff8876173564d2c335a5096bff2ae8197abc"
       define_method(:install) do
         bin.install "devtui"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/skatkov/devtui/releases/download/v0.37.0/devtui_Linux_arm64.tar.gz"
-      sha256 "cdbb73530eb27af43121b8ad0c1cae3fb36a1f9ccdc09ddf930d721ae1613087"
+      url "https://github.com/skatkov/devtui/releases/download/v0.38.0/devtui_Linux_arm64.tar.gz"
+      sha256 "4ae6fda7bc566a4e39c83004bb3994419d51608f4f560aab6bc555dbac7836fe"
       define_method(:install) do
         bin.install "devtui"
       end
